@@ -11,7 +11,7 @@ sys.path.insert(0, str(backend_dir))
 
 from app.ml.embeddings import EmbeddingGenerator
 from app.ml.vector_store import VectorStore
-from app.core.database import SessionLocal
+from app.core.datagit push -u origin mainbase import SessionLocal
 from app.models.paper import Paper
 
 def main():
