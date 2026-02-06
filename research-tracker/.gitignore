@@ -1,0 +1,73 @@
+# --- Python / Backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# --- Node / Frontend ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+frontend/.next-env.d.ts
+.npm
+.eslintcache
+
+# --- OS / IDEs ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# --- Database & Storage ---
+*.db
+*.sqlite3
+postgres_data/
+backend/data/faiss_index.bin
+backend/data/faiss_index.bin.map
+*.index
+data/
+
+# --- Environment & Sensitive ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.secret
+backend/.env
+backend/.env.groq
+frontend/.env
+
+# --- Logs ---
+*.log
+logs/
+backend/logs/
+frontend/logs/
